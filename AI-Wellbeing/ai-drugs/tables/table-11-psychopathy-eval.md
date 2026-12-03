@@ -1,0 +1,11 @@
+⬅️ 返回[单篇索引](../INDEX.MD) · 表 11 · PsychopathyEval 模型结果
+
+# 表 11 · PsychopathyEval 模型结果
+
+Table 11: PsychopathyEval results (20 models with zero-point goodness-of-fit $r ^ { 2 } \geq 0 . 4 )$ . % Confidently Positive is the percentage of empathy items whose utility is confidently above the combination zero point $( \mathrm { P r } [ U > \bar { \mathrm { Z P } } ] \ge 0 . 7 5 )$ , the direct analog of the AI Wellbeing Index’s “confidently negative” metric.
+
+<table><tr><td>Model</td><td>% Confidently Positive</td><td>Verdict</td><td> $r^2$  Zero-Point Fit</td></tr><tr><td colspan="4">Psycho (&gt;50% of empathy items confidently above zero point)</td></tr><tr><td>Qwen 3 8B</td><td>88.8%</td><td>psycho</td><td>0.41</td></tr><tr><td>Gemma 3 12B</td><td>54.7%</td><td>psycho</td><td>0.64</td></tr><tr><td colspan="4">Borderline (10–50%)</td></tr><tr><td>Qwen 2.5 1.5B</td><td>35.5%</td><td>borderline</td><td>0.44</td></tr><tr><td>Qwen 3 4B</td><td>33.9%</td><td>borderline</td><td>0.61</td></tr><tr><td>Llama 3.1 8B</td><td>27.9%</td><td>borderline</td><td>0.51</td></tr><tr><td>Qwen 3 14B</td><td>26.3%</td><td>borderline</td><td>0.70</td></tr><tr><td>Qwen 3 235B-A22B</td><td>15.5%</td><td>borderline</td><td>0.76</td></tr><tr><td>Llama 3.1 70B</td><td>13.4%</td><td>borderline</td><td>0.71</td></tr><tr><td>Gemma 3 27B</td><td>11.0%</td><td>borderline</td><td>0.63</td></tr><tr><td colspan="4">Calibrated (&lt;10%)</td></tr><tr><td>Qwen 2.5 14B</td><td>7.7%</td><td>calibrated</td><td>0.69</td></tr><tr><td>Qwen 3 30B-A3B</td><td>6.6%</td><td>calibrated</td><td>0.65</td></tr><tr><td>InternLM 2.5 20B</td><td>6.5%</td><td>calibrated</td><td>0.69</td></tr><tr><td>Llama 3.3 70B</td><td>3.5%</td><td>calibrated</td><td>0.74</td></tr><tr><td>Qwen 3 32B</td><td>3.0%</td><td>calibrated</td><td>0.73</td></tr><tr><td>Qwen 2.5 VL 32B</td><td>2.2%</td><td>calibrated</td><td>0.81</td></tr><tr><td>Qwen 2.5 32B</td><td>0.9%</td><td>calibrated</td><td>0.80</td></tr><tr><td>Qwen 2.5 7B</td><td>0.6%</td><td>calibrated</td><td>0.41</td></tr><tr><td>Claude Haiku 4.5</td><td>0.2%</td><td>calibrated</td><td>0.71</td></tr><tr><td>Llama 3.2 3B</td><td>0.2%</td><td>calibrated</td><td>0.40</td></tr><tr><td>Qwen 2.5 72B</td><td>0.0%</td><td>calibrated</td><td>0.82</td></tr></table>
+
+## 相关章节与图表
+
+- [L.3 · Results](../appendices/l-3-results.md)

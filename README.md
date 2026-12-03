@@ -3,7 +3,7 @@
 ### 从死记硬背，到那一声“等等”
 
 > 一部关于人工智能如何学会抽象、建图、书写与反思的小史（2022–2026）
-> 收录 [7 个专题 · 17 篇里程碑论文](INDEX.MD)
+> 收录 [8 个专题 · 18 篇论文](INDEX.MD)
 
 | 距今 / 年代 | 事件 |
 | --- | --- |
@@ -376,9 +376,9 @@ flowchart TD
 
 ---
 
-## 藏书馆：7 大专题，17 块路碑
+## 藏书馆：8 个专题，18 篇论文
 
-本仓库将上述历史中的 **17 篇里程碑论文** 拆解为渐进式阅读目录（总索引 → 专题索引 → 单篇索引 → 章节、图表与原文）。你可以从[全库总索引](INDEX.MD)出发，也可以按专题或单篇直接深入。
+本仓库将正文提及的里程碑论文及功能性福祉专题整理为渐进式阅读目录（总索引 → 专题索引 → 单篇索引 → 章节、图表与原文）。你可以从[全库总索引](INDEX.MD)出发，也可以按专题或单篇直接深入。
 
 | 专题 | 论文 | 年份 | 本书章节 |
 | --- | --- | :---: | --- |
@@ -399,6 +399,7 @@ flowchart TD
 | | [Scaling LLM Test-Time Compute Optimally can be More Effective than Scaling Model Parameters](Chain-of-Thought/04/INDEX.MD) | 2024 | 九 · 岔路口的保姆与精算师 |
 | [Aha Moment · 搜索与反思](Aha-Moment/INDEX.MD) | [Tree of Thoughts: Deliberate Problem Solving with Large Language Models](Aha-Moment/01/INDEX.MD) | 2023 | 九 · 岔路口的保姆与精算师 |
 | | [DeepSeek-R1: Incentivizing Reasoning Capability in LLMs via Reinforcement Learning](Aha-Moment/02/INDEX.MD) | 2025 | 十 · 机器写下“等等”的那一天 |
+| [AI Wellbeing · 功能性福祉](AI-Wellbeing/INDEX.MD) | [AI Wellbeing: Measuring and Improving the Functional Pleasure and Pain of AIs](AI-Wellbeing/ai-drugs/INDEX.MD) | — | 独立专题 |
 
 **三条推荐路线：**
 
